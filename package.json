@@ -1,0 +1,22 @@
+{
+  "name": "painel-novo-pac",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare:data": "uv run scripts/etl.py",
+    "clean": "rimraf dist src/.observablehq/cache",
+    "predev": "npm run prepare:data",
+    "dev": "observable preview",
+    "build": "observable build",
+    "observable": "observable"
+  },
+  "dependencies": {
+    "@observablehq/framework": "^1.13.4",
+    "@observablehq/plot": "^0.6.17",
+    "d3": "^7.9.0",
+    "rimraf": "^6.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
